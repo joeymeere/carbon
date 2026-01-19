@@ -9,21 +9,11 @@ pub enum Swap {
     SaberAddDecimalsDeposit,
     SaberAddDecimalsWithdraw,
     TokenSwap,
-    Sencha,
-    Step,
-    Cropper,
     Raydium,
     Crema {
         a_to_b: bool,
     },
-    Lifinity,
     Mercurial,
-    Cykura,
-    Serum {
-        side: Side,
-    },
-    MarinadeDeposit,
-    MarinadeUnstake,
     Aldrin {
         side: Side,
     },
@@ -37,39 +27,17 @@ pub enum Swap {
         x_to_y: bool,
     },
     Meteora,
-    GooseFX,
-    DeltaFi {
-        stable: bool,
-    },
-    Balansol,
     MarcoPolo {
         x_to_y: bool,
     },
-    Dradex {
-        side: Side,
-    },
     LifinityV2,
     RaydiumClmm,
-    Openbook {
-        side: Side,
-    },
     Phoenix {
         side: Side,
-    },
-    Symmetry {
-        from_token_id: u64,
-        to_token_id: u64,
     },
     TokenSwapV2,
     HeliumTreasuryManagementRedeemV0,
     StakeDexStakeWrappedSol,
-    StakeDexSwapViaStake {
-        bridge_stake_seed: u32,
-    },
-    GooseFXV2,
-    Perps,
-    PerpsAddLiquidity,
-    PerpsRemoveLiquidity,
     MeteoraDlmm,
     OpenBookV2 {
         side: Side,
@@ -77,11 +45,6 @@ pub enum Swap {
     RaydiumClmmV2,
     StakeDexPrefundWithdrawStakeAndDepositStake {
         bridge_stake_seed: u32,
-    },
-    Clone {
-        pool_index: u8,
-        quantity_is_input: bool,
-        quantity_is_collateral: bool,
     },
     SanctumS {
         src_lst_value_calc_accs: u8,
@@ -103,8 +66,6 @@ pub enum Swap {
         remaining_accounts_info: Option<RemainingAccountsInfo>,
     },
     OneIntro,
-    PumpWrappedBuy,
-    PumpWrappedSell,
     PerpsV2,
     PerpsV2AddLiquidity,
     PerpsV2RemoveLiquidity,
@@ -115,20 +76,11 @@ pub enum Swap {
     Obric {
         x_to_y: bool,
     },
-    FoxBuyFromEstimatedCost,
-    FoxClaimPartial {
-        is_y: bool,
-    },
     SolFi {
         is_quote_to_base: bool,
     },
     SolayerDelegateNoInit,
     SolayerUndelegateNoInit,
-    TokenMill {
-        side: Side,
-    },
-    DaosFunBuy,
-    DaosFunSell,
     ZeroFi,
     StakeDexWithdrawWrappedSol,
     VirtualsBuy,
@@ -137,15 +89,12 @@ pub enum Swap {
         in_index: u8,
         out_index: u8,
     },
-    PumpSwapBuy,
-    PumpSwapSell,
     Gamma,
     MeteoraDlmmSwapV2 {
         remaining_accounts_info: RemainingAccountsInfo,
     },
     Woofi,
     MeteoraDammV2,
-    MeteoraDynamicBondingCurveSwap,
     StabbleStableSwapV2,
     StabbleWeightedSwapV2,
     RaydiumLaunchlabBuy {
@@ -171,10 +120,6 @@ pub enum Swap {
     TesseraV {
         side: Side,
     },
-    PumpWrappedBuyV2,
-    PumpWrappedSellV2,
-    PumpSwapBuyV2,
-    PumpSwapSellV2,
     Heaven {
         a_to_b: bool,
     },
@@ -212,4 +157,22 @@ pub enum Swap {
     },
     PumpWrappedBuyV4,
     PumpWrappedSellV4,
+    CarrotIssue,
+    CarrotRedeem,
+    Manifest {
+        side: Side,
+    },
+    BisonFi {
+        a_to_b: bool,
+    },
+    HumidiFiV2 {
+        swap_id: u64,
+        is_base_to_quote: bool,
+    },
+    PerenaStar {
+        is_mint: bool,
+    },
+    GoonFiV2 {
+        is_bid: bool,
+    },
 }
